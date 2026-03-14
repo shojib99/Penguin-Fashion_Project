@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penguin Fashion | Shojib Sheikh</title>
+
+
+    <!-- Google font CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+
+    <header class=" bg-[#fffbf0] relative">
+        
+        <!-- Navbar -->
+        <nav class="flex justify-between items-center container mx-auto py-4">
+            <img src="./assets/icons/logo.png" alt="" class="w-[225px] h-[31px]">
+
+            
+            <div class="hidden sm:flex flex-1 max-w-md relative mx-4">
+    <input 
+        type="text" 
+        id="product-search"
+        placeholder="Search jacket..." 
+        class="w-full bg-gray-100 border border-transparent focus:border-[#FABE4C] focus:bg-white py-2 pl-10 pr-4 rounded-full text-sm transition-all outline-none"
+    >
+    <div class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-[#FABE4C]">
+        <i class="fa-solid fa-magnifying-glass text-xs"></i>
+    </div>
+</div>
+            
+            <ul class="items-center gap-2 font-semibold hidden md:flex">
+                <li>Home</li>
+                <li>Product</li>
+                <li>About us</li>
+                <li>Contact Us</li>
+            </ul>
+
+            <span class="block md:hidden"><i class="fa-solid fa-bars"></i></span>
+        </nav>
+        
+
+
+        <!-- Banner -->
+        <section class="min-h-[75vh] flex justify-between items-center gap-4 container mx-auto">
+            <div class="hidden md:block">
+                <h2 class="text-[#FABE4C] text-[80px] md:leading-[75px] xl:leading-[35px]">Be the Penguins</h2>
+                <h2 class="text-[#363958] text-[80px]">of Winter</h2>
+                <p>Discover the ultimate blend of style and comfort with our exclusive winter collection.
+                   <br> Designed to keep you warm while making a bold fashion statement.</p>
+                    
+                <button
+                    class="button-linear-gradient rounded-[10px] w-[170px] h-[60px] inline-block font-semibold text-white mt-[14px]">
+                    <i class="fa-solid fa-cart-arrow-down"></i>
+                    BUY
+                    NOW</button>
+            </div>
+
+            <img src="./assets/images/Good.png" alt="rounded image" class="w-[550px] h-[550px] rounded-[20px] object-cover">
+        </section>
+
+
+        <!-- Png Img -->
+        <img src="./assets/icons/banner_dot.png" alt="" class="absolute top-0 left-[50%]">
+    </header>
+
+
+ <!--Man Jacket--> 
+    <section class="container mx-auto my-[100px]">
+
+        <h2 class="text-[48px] ">Man JACKET</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-[49px]">
+            <div class="shadow p-4 rounded-md">
+                <img src="./assets/images/jacket-4.png" alt=""
+                    class="w-full h-[293px] bg-[#f1f1f1] rounded-[20px] py-3 px-2">
+                <h4 class="text-[24px] font-bold">Snowboard Jacket Mens </h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem suscipit inventore</p>
+                <div class="flex items-center justify-between gap-4">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$234</h4>
+                    <button
+                        class="button-linear-gradient rounded-[10px] w-[170px] h-[60px] inline-block font-semibold text-white mt-[14px]">
+                        <i class="fa-solid fa-cart-arrow-down"></i>
+                        BUY
+                        NOW</button>
+                </div>
+            </div>
+            <div class="shadow p-4 rounded-md">
+                <img src="./assets/images/jacket-5.png" alt=""
+                    class="w-full h-[293px] bg-[#f1f1f1] rounded-[20px] py-3 px-2">
+                <h4 class="text-[24px] font-bold">Man Leather Jackets</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem suscipit inventore</p>
+                <div class="flex items-center justify-between gap-4">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$240</h4>
+                    <button
+                        class="button-linear-gradient rounded-[10px] w-[170px] h-[60px] inline-block font-semibold text-white mt-[14px]">
+                        <i class="fa-solid fa-cart-arrow-down"></i>
+                        BUY
+                        NOW</button>
+                </div>
+            </div>
+            <div class="shadow p-4 rounded-md">
+
+                <img src="./assets/images/jacket-6.png" alt=""
+                    class="w-full h-[293px] bg-[#f1f1f1] rounded-[20px] py-3 px-2">
+                <h4 class="text-[24px] font-bold">Man Casual Jackets</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem suscipit inventore</p>
+                <div class="flex items-center justify-between gap-4">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$400</h4>
+                    <button
+                        class="button-linear-gradient rounded-[10px] w-[170px] h-[60px] inline-block font-semibold text-white mt-[14px]">
+                        <i class="fa-solid fa-cart-arrow-down"></i>
+                        BUY
+                        NOW</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Woman section -->
+    <section class="container mx-auto my-[70px]">
+        <h2 class="text-[48px] ">WOMAN JACKET</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-[49px]">
+            <div class="shadow p-4 rounded-md">
+                <img src="./assets/images/jacket-1.png" alt=""
+                    class="w-full h-[293px] bg-[#f1f1f1] rounded-[20px] py-3 px-2">
+                <h4 class="text-[24px] font-bold">Yellow Coat jacket</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem suscipit inventore</p>
+                <div class="flex items-center justify-between gap-4">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$334</h4>
+                    <button
+                        class="button-linear-gradient rounded-[10px] w-[170px] h-[60px] inline-block font-semibold text-white mt-[14px]">
+                        <i class="fa-solid fa-cart-arrow-down"></i>
+                        BUY
+                        NOW</button>
+                </div>
+            </div>
+            <div class="shadow p-4 rounded-md">
+                <img src="./assets/images/jacket-2.png" alt=""
+                    class="w-full h-[293px] bg-[#f1f1f1] rounded-[20px] py-3 px-2">
+                <h4 class="text-[24px] font-bold">Ladies Jacket</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem suscipit inventore</p>
+                <div class="flex items-center justify-between gap-4">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$424</h4>
+                    <button
+                        class="button-linear-gradient rounded-[10px] w-[170px] h-[60px] inline-block font-semibold text-white mt-[14px]">
+                        <i class="fa-solid fa-cart-arrow-down"></i>
+                        BUY
+                        NOW</button>
+                </div>
+            </div>
+            <div class="shadow p-4 rounded-md">
+
+                <img src="./assets/images/jacket-3.png" alt=""
+                    class="w-full h-[293px] bg-[#f1f1f1] rounded-[20px] py-3 px-2">
+                <h4 class="text-[24px] font-bold">Woman Leather jacket</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem suscipit inventore</p>
+                <div class="flex items-center justify-between gap-4">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$234</h4>
+                    <button
+                        class="button-linear-gradient rounded-[10px] w-[170px] h-[60px] inline-block font-semibold text-white mt-[14px]">
+                        <i class="fa-solid fa-cart-arrow-down"></i>
+                        BUY
+                        NOW</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Child section -->
+    <section class="container mx-auto my-[70px]">
+
+        <h2 class="text-[48px] ">CHILD JACKET</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-[49px]">
+            <div class="shadow p-4 rounded-md">
+                <img src="./assets/images/child1.jpg" alt=""
+                    class="w-full h-[293px] bg-[#f1f1f1] rounded-[20px] py-3 px-2">
+                <h4 class="text-[24px] font-bold">Snowboard Jacket Mens </h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem suscipit inventore</p>
+                <div class="flex items-center justify-between gap-4">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$200</h4>
+                    <button
+                        class="button-linear-gradient rounded-[10px] w-[170px] h-[60px] inline-block font-semibold text-white mt-[14px]">
+                        <i class="fa-solid fa-cart-arrow-down"></i>
+                        BUY
+                        NOW</button>
+                </div>
+            </div>
+            <div class="shadow p-4 rounded-md">
+                <img src="./assets/images/child2.jpg" alt=""
+                    class="w-full h-[293px] bg-[#f1f1f1] rounded-[20px] py-3 px-2">
+                <h4 class="text-[24px] font-bold">Man Leather Jackets</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem suscipit inventore</p>
+                <div class="flex items-center justify-between gap-4">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$150</h4>
+                    <button
+                        class="button-linear-gradient rounded-[10px] w-[170px] h-[60px] inline-block font-semibold text-white mt-[14px]">
+                        <i class="fa-solid fa-cart-arrow-down"></i>
+                        BUY
+                        NOW</button>
+                </div>
+            </div>
+            <div class="shadow p-4 rounded-md">
+
+                <img src="./assets/images/child3.jpg" alt=""
+                    class="w-full h-[293px] bg-[#f1f1f1] rounded-[20px] py-3 px-2">
+                <h4 class="text-[24px] font-bold">Man Casual Jackets</h4>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem suscipit inventore</p>
+                <div class="flex items-center justify-between gap-4">
+                    <h4 class="text-[#FABE4C] text-[26px] lg:text-[36px] font-bold">$345</h4>
+                    <button
+                        class="button-linear-gradient rounded-[10px] w-[170px] h-[60px] inline-block font-semibold text-white mt-[14px]">
+                        <i class="fa-solid fa-cart-arrow-down"></i>
+                        BUY
+                        NOW</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our facilities section -->
+    <section class="grid grid-cols-1 md:grid-cols-2 items-center justify-between gap-4 container mx-auto">
+        <div class="space-y-[25px] order-2">
+            <div class="flex items-center gap-3 shadow rounded-md p-2">
+                <img src="./assets/icons/house.png" alt="" class="w-[78px]">
+                <div>
+                    <h4 class="text-[24px] font-bold">Find the perfect fit</h4>
+                    <p>Everybody is different, which is why we offer styles for every body.</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-3 shadow rounded-md p-2">
+                <img src="./assets/icons/box.png" alt="" class="w-[78px]">
+                <div>
+                    <h4 class="text-[24px] font-bold">Free Exchanges</h4>
+                    <p>One of the many reasons you can shop
+                        with peace of mind..</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-3 shadow rounded-md p-2">
+                <img src="./assets/icons/question.png" alt="" class="w-[78px]">
+                <div>
+                    <h4 class="text-[24px] font-bold">Contact our seller</h4>
+                    <p>They are here to help you. That's quite
+                        literally what we pay them for.</p>
+                </div>
+            </div>
+        </div>
+        <img src="./assets/images/shopping.png" alt="" class="order-1 md:order-3">
+    </section>
+
+</body>
+
+</html>
